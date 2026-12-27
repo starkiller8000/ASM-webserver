@@ -247,6 +247,6 @@ exit:
     write_static: .string "HTTP/1.0 200 OK\r\n\r\n"
     space: .string " "
     double_cr_lf: .string "\r\n\r\n"
-![Uploading image.png…]()
+
 
 ```
